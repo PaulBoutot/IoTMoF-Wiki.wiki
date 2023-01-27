@@ -75,3 +75,17 @@ A new folder in _src-gen_ will be created containing all artifacts.
 
 ![image](https://user-images.githubusercontent.com/23088754/215086667-08f69433-8eb5-401d-8015-b492a5c1410f.png)
 
+## 2.3 Creating the Use Case Diagram Representation
+
+Right-click on the _demo.usecasediagram_ file and select **New > Representation File**.
+
+![image](https://user-images.githubusercontent.com/23088754/215105471-1095452c-a1c7-4c64-9232-b4cc34357b32.png)
+
+Select _Initialize from a semantic resource_ and click _Finish_
+
+![image](https://user-images.githubusercontent.com/23088754/215105863-8a674fd4-a1bd-4c6c-94fc-4f69ee46a034.png)
+
+Select the **IoT Domain Model** and **Use Case Diagram** viewpoints and click _OK_ to create the _demo.aird_ representation file.
+
+![image](https://user-images.githubusercontent.com/23088754/215106535-16619985-d063-4479-b8b3-5fb68a950c7f.png)
+
