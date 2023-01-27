@@ -5,6 +5,14 @@ The following guide walks you through the basics of Modelling with IoTMoF.
 Contents:
 * [Preparation](#preparation)
 * [Modelling](#modelling)
+  * [Creating an IoTMoF Project](#part2-1)
+  * [Creating the UCM4IoT Model](#part2-2)
+  * [Creating the IoT Use Case Diagram Representation](#part2-3)
+  * [Creating the IoT Domain Model Representation](#part2-4)
+  * [Creating the IoT Information Model](#part2-5)
+  * [Creating the Textual Statechart Model](#part2-6)
+  * [Creating the Configuration Model](#part2-7)
+  * [Generating Code](#part2-8)
 
 IoTMoF is a requirements-driven **IoT** **Mo**delling **F**ramework (IoTMoF) that covers model-driven requirements development, design, and code generation for IoT platforms and aims to produce more complete and reliable implementations for adaptive IoT systems. The [video](http://www.youtube.com/watch?v=uhoK8d28C1c) below gives a brief overview of the tool.
 
@@ -41,7 +49,7 @@ An IoTMoF project utilizes the following models:
 * [Textual Statechart Models]()
 * [Configuration Models]()
 
-## 2.1 Creating an IoTMoF Project
+## <a name="part2-1"></a>2.1 Creating an IoTMoF Project
 
 Click **UCM4IoT > Instantiate UCM4IoT Project**.
 
@@ -57,7 +65,7 @@ After creating the project, you will find the file _demo.ucmiot_ in your workspa
 
 ![image](https://user-images.githubusercontent.com/23088754/215082213-272e45aa-4a50-43fa-bc67-b6f53397c9d6.png)
 
-## 2.2 Creating the UCM4IoT Model
+## <a name="part2-2"></a>2.2 Creating the UCM4IoT Model
 
 Open the file named _demo.ucmiot_, and when prompted to convert the project into an _Xtext_ project, select yes.
 
@@ -75,7 +83,7 @@ A new folder in _src-gen_ will be created containing several artifacts.
 
 ![image](https://user-images.githubusercontent.com/23088754/215086667-08f69433-8eb5-401d-8015-b492a5c1410f.png)
 
-## 2.3 Creating the IoT Use Case Diagram Representation
+## <a name="part2-3"></a>2.3 Creating the IoT Use Case Diagram Representation
 
 Right-click on the _demo.usecasediagram_ file and select **New > Representation File**.
 
@@ -107,7 +115,7 @@ A sample **Use Case Diagram** is displayed below.
 
 ![image](https://user-images.githubusercontent.com/23088754/215109881-5355bd2b-5c23-47ad-a96f-2749b77e32ca.png)
 
-## 2.4 Creating the IoT Domain Model Representation
+## <a name="part2-4"></a>2.4 Creating the IoT Domain Model Representation
 
 Repeat the previous steps from 2.3 selecting the **IoTDomainModel** viewpoint instead, and click _OK_ to create the _demo2.aird_ representation file. In the _demo2.aird_ representation file, click the _New..._ command, then select the **IoT Domain Model** representation and click **Next > Finish**.
 
@@ -123,13 +131,13 @@ A sample **IoT Domain Model** is displayed below.
 
 ![image](https://user-images.githubusercontent.com/23088754/215111842-c3569b2b-6fd9-4946-b817-d8a23521ef07.png)
 
-## 2.5 Creating the IoT Information Model
+## <a name="part2-5"></a>2.5 Creating the IoT Information Model
 
 Using the Palette, the **IoT Domain Model** may be transformed into an **IoT Information Model**.
 
 ![image](https://user-images.githubusercontent.com/23088754/215112752-f3e51c0b-172f-4a10-b3e0-8fcbf859bb45.png)
 
-## 2.6 Creating the Textual Statechart Model
+## <a name="part2-6"></a>2.6 Creating the Textual Statechart Model
 
 The textual statechart model is generated from the **UCM4IoT Model** and **IoT Information Model**. The _statechart.stcmiot_ file was generated from the **UCM4IoT Model**.
 
@@ -139,11 +147,11 @@ TODO: steps to generate statechart from the IoT Information Model
 
 TODO: steps to combine the two generated statecharts
 
-## 2.7 Creating the Configuration Model
+## <a name="part2-7"></a>2.7 Creating the Configuration Model
 
 TODO: steps to generate the configuration model from the IoT Information Model
 
-## 2.8 Generating Code
+## <a name="part2-8"></a>2.8 Generating Code
 
 Right-click anywhere in the project. Click the _Build Project_ command.
 
