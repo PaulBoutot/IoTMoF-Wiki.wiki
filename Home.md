@@ -4,5 +4,6 @@ Welcome to the IoTMoF Manual!
 * User Manual
   * [Tutorial](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Tutorial)
 * Developer Manual
-  * [Modelling Languages](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Modelling-Languages)
   * [Project Structure](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure)
+  * [Modelling Languages and Transformations](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Modelling-Languages)
+  * [Contributing to the Project]()
