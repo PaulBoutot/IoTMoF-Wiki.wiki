@@ -71,7 +71,7 @@ Right-click anywhere in _demo.ucmiot_ and click the _Generate All_ command
 
 ![image](https://user-images.githubusercontent.com/23088754/215086330-e22bc5e5-62e6-4b0b-926e-7fc5e4984fce.png)
 
-A new folder in _src-gen_ will be created containing all artifacts.
+A new folder in _src-gen_ will be created containing several artifacts.
 
 ![image](https://user-images.githubusercontent.com/23088754/215086667-08f69433-8eb5-401d-8015-b492a5c1410f.png)
 
@@ -123,3 +123,32 @@ A sample **IoT Domain Model** is displayed below.
 
 ![image](https://user-images.githubusercontent.com/23088754/215111842-c3569b2b-6fd9-4946-b817-d8a23521ef07.png)
 
+## 2.5 Creating the IoT Information Model
+
+Using the Palette, the **IoT Domain Model** may be transformed into an **IoT Information Model**.
+
+![image](https://user-images.githubusercontent.com/23088754/215112752-f3e51c0b-172f-4a10-b3e0-8fcbf859bb45.png)
+
+## 2.6 Creating the Textual Statechart Model
+
+The textual statechart model is generated from the **UCM4IoT Model** and **IoT Information Model**. The _statechart.stcmiot_ file was generated from the **UCM4IoT Model**.
+
+![image](https://user-images.githubusercontent.com/23088754/215114309-b93fc85c-2446-4f29-8c88-d2779f9f6e3f.png)
+
+TODO: steps to generate statechart from the IoT Information Model
+
+TODO: steps to combine the two generated statecharts
+
+## 2.7 Creating the Configuration Model
+
+TODO: steps to generate the configuration model from the IoT Information Model
+
+## 2.8 Generating Code
+
+Right-click anywhere in the project. Click the _Build Project_ command.
+
+![image](https://user-images.githubusercontent.com/23088754/215119162-39072946-74e3-4fd3-b86a-631e58e87c07.png)
+
+Two files, _main.ino_ and _driver.ino_ will be generated.
+
+![image](https://user-images.githubusercontent.com/23088754/215119510-7224dd8e-ed50-410b-aaf0-74d26fb2cac3.png)
