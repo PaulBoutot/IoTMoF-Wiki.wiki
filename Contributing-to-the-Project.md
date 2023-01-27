@@ -68,7 +68,9 @@ All contributions to the Configuration Modelling Language should be done in thes
 * ```mde.iot.config.dsl``` provides grammar definition and all language-specific components.
   * ```mde.iot.config.dsl/src/mde.iot.config``` provides files related to the Configuration Modelling language.
     * ```ConfigDSL.xtext``` the Configuration Modelling language grammar definition.
+  * ```mde.iot.config.dsl/src/mde.iot.config.generator``` provides files related to generating models and artifacts from a Configuration model.
 
+The metamodel of the Configuration Modelling language can be found in ```mde.iot.config.dsl/model/generated/ConfigDSL.ecore```. This metamodel is generated from the ```ConfigDSL.xtext``` found in ```mde.iot.config.dsl/src/mde.iot.config```.
 
 # Contributing to the Statechart Modelling Language
 All contributions to the Statechart Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#statechart).
@@ -77,3 +79,6 @@ All contributions to the Statechart Modelling Language should be done in these [
 * ```mde.iot.stcm4iot.dsl``` provides grammar definition and all language-specific components.
   * ```mde.iot.stcm4iot.dsl/src/mde.iot.stcm4iot``` provides files related to the Textual Statechart Modelling language.
     * ```Stcm4iot.xtext``` the Textual Statechart Modelling language grammar definition.
+  * ```mde.iot.stcm4iot.dsl/src/mde.iot.stcm4iot.generator``` provides files related to generating models and artifacts from a Textual Statechart model.
+
+The metamodel of the Textual Statechart Modelling language can be found in ```mde.iot.stcm4iot.dsl/model/generated/Stcm4iot.ecore```. This metamodel is generated from the ```Stcm4iot.xtext``` found in ```mde.iot.stcm4iot.dsl/src/mde.iot.stcm4iot```.
