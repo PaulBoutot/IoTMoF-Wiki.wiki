@@ -85,7 +85,24 @@ Select _Initialize from a semantic resource_ and click _Finish_
 
 ![image](https://user-images.githubusercontent.com/23088754/215105863-8a674fd4-a1bd-4c6c-94fc-4f69ee46a034.png)
 
-Select the **IoT Domain Model** and **Use Case Diagram** viewpoints and click _OK_ to create the _demo.aird_ representation file.
+Select the **IoTDomainModel** and **UseCaseDiagram** viewpoints and click _OK_ to create the _demo.aird_ representation file.
 
 ![image](https://user-images.githubusercontent.com/23088754/215106535-16619985-d063-4479-b8b3-5fb68a950c7f.png)
+
+In the _demo.aird_ representation file, click the _New..._ command.
+
+![image](https://user-images.githubusercontent.com/23088754/215108088-4044740b-4be6-4b6b-b284-52b07a617243.png)
+
+Select the **UseCase Diagram** representation and click **Next > Finish**.
+
+![image](https://user-images.githubusercontent.com/23088754/215108260-482f5682-cb28-49a4-b325-b896c0b77483.png)
+
+![image](https://user-images.githubusercontent.com/23088754/215108801-21ffe255-2440-4a62-9116-f622bfb196c1.png)
+
+Choose a meaningful name and click on _OK_ to create the **Use Case Diagram**.
+
+![image](https://user-images.githubusercontent.com/23088754/215108542-54a4687d-02f1-4b54-b3f4-2de55afdc95a.png)
+
+
+
 
