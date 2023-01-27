@@ -20,7 +20,7 @@ You should see the following projects:
 | `mde.iot.ucm4iot.dsl.ui`       | The Eclipse editor and other workbench related functionality
 | `mde.iot.ucm4iot.dsl.ui.tests` | UI tests for the Eclipse editor
 
-IoT Use Case Diagram Packages:
+IoT Use Case Diagram Projects:
 | [Sirius](https://www.eclipse.org/sirius/download.html) Project | Purpose
 | --------------------------------------- | ------------- 
 | `mde.iot.ucm4iot.usecasediagram`        | The metamodel of the modelling language
@@ -28,7 +28,7 @@ IoT Use Case Diagram Packages:
 | `mde.iot.ucm4iot.usecasediagram.edit`   | 
 | `mde.iot.ucm4iot.usecasediagram.editor` | 
 
-IoT Domain Model Packages:
+IoT Domain Model Projects:
 | [Sirius](https://www.eclipse.org/sirius/download.html) Project | Purpose
 | --------------------------------------- | ------------- 
 | `mde.iot.ucm4iot.iotdomainmodel`        | The metamodel of the modelling language
@@ -36,7 +36,7 @@ IoT Domain Model Packages:
 | `mde.iot.ucm4iot.iotdomainmodel.edit`   | 
 | `mde.iot.ucm4iot.iotdomainmodel.editor` | 
 
-Configuration Model Packages:
+Configuration Model Projects:
 | [Xtext](https://www.eclipse.org/Xtext/download.html)/[Xtend](https://www.eclipse.org/xtend/download.html) Project | Purpose
 | ----------------------------- | ------------- 
 | `mde.iot.config.dsl`          | The grammar definition and all language-specific components (parser, lexer, linker, validation, etc.)
@@ -45,7 +45,7 @@ Configuration Model Packages:
 | `mde.iot.config.dsl.ui`       | The Eclipse editor and other workbench related functionality
 | `mde.iot.config.dsl.ui.tests` | UI tests for the Eclipse editor
 
-Statechart Model Packages:
+Statechart Model Projects:
 | [Xtext](https://www.eclipse.org/Xtext/download.html)/[Xtend](https://www.eclipse.org/xtend/download.html) Project | Purpose
 | ------------------------------- | ------------- 
 | `mde.iot.stcm4iot.dsl`          | The grammar definition and all language-specific components (parser, lexer, linker, validation, etc.)
