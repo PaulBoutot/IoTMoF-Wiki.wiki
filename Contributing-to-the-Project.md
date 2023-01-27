@@ -62,8 +62,8 @@ All contributions to the IoT Domain Modelling Language or the IoT Information Mo
     * `iotdomainmodel.odesign` definition of the graphical syntax and editor.
 
 # Contributing to the Configuration Modelling Language
-All contributions to the Configuration Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#config)
+All contributions to the Configuration Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#config).
 
 
 # Contributing to the Statechart Modelling Language
-All contributions to the Statechart Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#statechart)
+All contributions to the Statechart Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#statechart).
