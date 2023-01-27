@@ -6,4 +6,4 @@ Welcome to the IoTMoF Manual!
 * Developer Manual
   * [Project Structure](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure)
   * [Modelling Languages and Transformations](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Modelling-Languages)
-  * [Contributing to the Project]()
+  * [Contributing to the Project](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Contributing-to-the-Project)
