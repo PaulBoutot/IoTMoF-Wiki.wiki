@@ -40,14 +40,13 @@ Once done, the following Eclipse instance will be opened.
 
 # <a name="modelling"></a>2. Modelling
 
-An IoTMoF project utilizes the following models:
+An IoTMoF project utilizes the following modelling languages:
 
-* [UCM4IoT Models]()
-* [IoT Use Case Diagrams]()
-* [IoT Domain Models]()
-* [IoT Information Models]()
-* [Textual Statechart Models]()
-* [Configuration Models]()
+* [UCM4IoT Modelling Language](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-UCM4IoT-Modelling-Langauge)
+* [IoT Use Case Diagram Language](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-IoT-Use-Case-Diagram-Language)
+* [IoT Domain/Information Modelling Language](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-IoT-Domain-and-Information-Modelling-Language)
+* [Textual Statechart Modelling Language](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-Textual-Statechart-Modelling-Language)
+* [Configuration Modelling Language](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-Configuration-Modelling-Language)
 
 ## <a name="part2-1"></a>2.1 Creating an IoTMoF Project
 
