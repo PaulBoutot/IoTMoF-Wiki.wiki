@@ -64,6 +64,16 @@ All contributions to the IoT Domain Modelling Language or the IoT Information Mo
 # Contributing to the Configuration Modelling Language
 All contributions to the Configuration Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#config).
 
+### Language Contributions
+* ```mde.iot.config.dsl``` provides grammar definition and all language-specific components.
+  * ```mde.iot.config.dsl/src/mde.iot.config``` provides files related to the Configuration Modelling language.
+    * ```ConfigDSL.xtext``` the Configuration Modelling language grammar definition.
+
 
 # Contributing to the Statechart Modelling Language
 All contributions to the Statechart Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#statechart).
+
+### Language Contributions
+* ```mde.iot.stcm4iot.dsl``` provides grammar definition and all language-specific components.
+  * ```mde.iot.stcm4iot.dsl/src/mde.iot.stcm4iot``` provides files related to the Textual Statechart Modelling language.
+    * ```Stcm4iot.xtext``` the Textual Statechart Modelling language grammar definition.
