@@ -28,7 +28,7 @@ You should see the following projects:
 | `mde.iot.ucm4iot.usecasediagram.edit`   | 
 | `mde.iot.ucm4iot.usecasediagram.editor` | 
 
-### IoT Domain Model Projects:
+### IoT Domain/Information Model Projects:
 | [Sirius](https://www.eclipse.org/sirius/download.html) Project | Purpose
 | --------------------------------------- | ------------- 
 | `mde.iot.ucm4iot.iotdomainmodel`        | The metamodel of the modelling language
