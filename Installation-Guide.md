@@ -1,6 +1,7 @@
 # 0. Install Eclipse Modelling Tools
 
-You can follow these steps to have the environment work:
+You can follow these steps to have the Eclipse Application work:
+
 # 1. Install the following plugins
 1. [Xtext](https://www.eclipse.org/Xtext/download.html)
 2. [Xtend](https://www.eclipse.org/xtend/download.html)
@@ -73,6 +74,6 @@ The errors will look like the following:
 7. In the window that pops up, select **Apply and Close**
 8. Repeat steps 3-7 for each error message.
 
-## Note: in case you're still not able to run the environment
+**Note:** _in case you're still not able to run the Eclipse Application_
 * Make sure the plugins are installed correctly
 * Make sure that the packages have been added into your Eclipse workspace correctly
