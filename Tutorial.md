@@ -24,9 +24,48 @@ Click **Run > Run As > Eclipse Application** or alternatively use the keyboard s
 
 ![Run As Eclipse Application](https://user-images.githubusercontent.com/23088754/215077474-294667b2-7a7f-4229-90d7-ff72f917a566.png "Run As")
 
+## 1.2 Opening the Application
+
 Once done, the following Eclipse instance will be opened.
 
 ![image](https://user-images.githubusercontent.com/23088754/215079653-dc9c69ab-d0aa-41cf-a90e-30ff00248cc4.png)
 
 # <a name="modelling"></a>2. Modelling
+
+An IoTMoF project utilizes the following models:
+
+* [UCM4IoT Models]()
+* [IoT Use Case Diagrams]()
+* [IoT Domain Models]()
+* [IoT Information Models]()
+* [Textual Statechart Models]()
+* [Configuration Models]()
+
+## 2.1 Creating an IoTMoF Project
+
+Click **UCM4IoT > Instantiate UCM4IoT Project**.
+
+![image](https://user-images.githubusercontent.com/23088754/215080857-42348e5e-b4f0-47da-b558-5391236d9883.png)
+
+Choose a meaningful project name and click on _Finish_ to create the project.
+
+**Project Name:** demo
+
+![image](https://user-images.githubusercontent.com/23088754/215082045-dbf3f325-4301-4949-bd1b-9ff88db28311.png)
+
+After creating the project, you will find the file _demo.ucmiot_ in your workspace.
+
+![image](https://user-images.githubusercontent.com/23088754/215082213-272e45aa-4a50-43fa-bc67-b6f53397c9d6.png)
+
+## 2.2 Creating the UCM4IoT Model
+
+Open the file named _demo.ucmiot_, and when prompted to convert the project into an _Xtext_ project, select yes.
+
+![image](https://user-images.githubusercontent.com/23088754/215082493-5df50ac6-b602-41d5-bd6f-55c237720732.png)
+
+A template of a UCM4IoT model can be found [here]().
+
+![image](https://user-images.githubusercontent.com/23088754/215082643-7f4c849e-ac78-4425-ac70-90aef493d314.png)
+
+
 
