@@ -63,9 +63,15 @@ Open the file named _demo.ucmiot_, and when prompted to convert the project into
 
 ![image](https://user-images.githubusercontent.com/23088754/215082493-5df50ac6-b602-41d5-bd6f-55c237720732.png)
 
-A template of a UCM4IoT model can be found [here]().
+A template of a UCM4IoT model can be found [here](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/The-UCM4IoT-Modelling-Langauge#template).
 
 ![image](https://user-images.githubusercontent.com/23088754/215082643-7f4c849e-ac78-4425-ac70-90aef493d314.png)
 
+Right-click anywhere in _demo.ucmiot_ and click the _Generate All_ command
 
+![image](https://user-images.githubusercontent.com/23088754/215086330-e22bc5e5-62e6-4b0b-926e-7fc5e4984fce.png)
+
+A new folder in _src-gen_ will be created containing all artifacts.
+
+![image](https://user-images.githubusercontent.com/23088754/215086667-08f69433-8eb5-401d-8015-b492a5c1410f.png)
 
