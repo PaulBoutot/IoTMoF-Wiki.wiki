@@ -32,17 +32,34 @@ All contributions to the IoT Use Case Diagram Language should be done in these [
     * `usecasediagram.ecore` metamodel of the IoT Use Case Diagram Language.
     * `usecasediagram.aird` alternative view of the metamodel.
     * `usecasediagram.genmodel` generates code from the metamodel.
-* `mde.iot.ucm4iot.usecasediagram.design` Sirius project for the IoT Use Case Diagram Language.
-  * `mde.iot.ucm4iot.usecasediagram.design/description` provides graphical syntax definition and editor.
-    * `usecasediagram.odesign` definition of the graphical syntax and editor.
 
 **Note:** changes to `usecasediagram.ecore` don't take effect immediately. For changes to take effect, do the following:
 1. Open `usecasediagram.genmodel`.
 2. Right-click and select _Generate All_.
 
+### Concrete Syntax and Editor Contributions
+* `mde.iot.ucm4iot.usecasediagram.design` Sirius project for the IoT Use Case Diagram Language.
+  * `mde.iot.ucm4iot.usecasediagram.design/description` provides graphical syntax definition and editor.
+    * `usecasediagram.odesign` definition of the graphical syntax and editor.
+
 # Contributing to the IoT Domain/Information Modelling Language
 All contributions to the IoT Domain Modelling Language or the IoT Information Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#iotdomain).
 
+### Metamodel Contributions
+* `mde.iot.ucm4iot.iotdomainmodel` defines the IoT Domain/Information Modelling Language.
+  * `mde.iot.ucm4iot.iotdomainmodel/model` provides metamodel of the IoT Domain/Information Modelling Language.
+    * `iotdomainmodel.ecore` metamodel of the IoT Domain/Information Modelling Language.
+    * `iotdomainmodel.aird` alternative view of the metamodel.
+    * `iotdomainmodel.genmodel` generates code from the metamodel.
+
+**Note:** changes to `iotdomainmodel.ecore` don't take effect immediately. For changes to take effect, do the following:
+1. Open `iotdomainmodel.genmodel`.
+2. Right-click and select _Generate All_.
+
+### Concrete Syntax and Editor Contributions
+* `mde.iot.ucm4iot.iotdomainmodel.design` Sirius project for the IoT Domain Modelling Language.
+  * `mde.iot.ucm4iot.iotdomainmodel.design/description` provides graphical syntax definition and editor.
+    * `iotdomainmodel.odesign` definition of the graphical syntax and editor.
 
 # Contributing to the Configuration Modelling Language
 All contributions to the Configuration Modelling Language should be done in these [projects](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Project-Structure#config)
