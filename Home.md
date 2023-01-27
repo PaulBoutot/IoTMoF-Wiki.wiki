@@ -1,6 +1,6 @@
 Welcome to the IoTMoF Manual!
 * Installation
-  * [Installation guide (for users and developers)]()
+  * [Installation guide (for users and developers)](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Installation-Guide)
 * User Manual
   * [Tutorial]()
 * Developer Manual
