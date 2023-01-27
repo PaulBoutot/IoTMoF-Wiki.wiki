@@ -8,7 +8,7 @@
 | `mde.iot.ucm4iot.dsl.ui`       | The Eclipse editor and other workbench related functionality
 | `mde.iot.ucm4iot.dsl.ui.tests` | UI tests for the Eclipse editor
 
-IoT Use Case Diagram Projects:
+### IoT Use Case Diagram Projects:
 | [Sirius](https://www.eclipse.org/sirius/download.html) Project | Purpose
 | --------------------------------------- | ------------- 
 | `mde.iot.ucm4iot.usecasediagram`        | The metamodel of the modelling language
@@ -16,7 +16,7 @@ IoT Use Case Diagram Projects:
 | `mde.iot.ucm4iot.usecasediagram.edit`   | 
 | `mde.iot.ucm4iot.usecasediagram.editor` | 
 
-IoT Domain Model Projects:
+### IoT Domain Model Projects:
 | [Sirius](https://www.eclipse.org/sirius/download.html) Project | Purpose
 | --------------------------------------- | ------------- 
 | `mde.iot.ucm4iot.iotdomainmodel`        | The metamodel of the modelling language
@@ -24,7 +24,7 @@ IoT Domain Model Projects:
 | `mde.iot.ucm4iot.iotdomainmodel.edit`   | 
 | `mde.iot.ucm4iot.iotdomainmodel.editor` | 
 
-Configuration Model Projects:
+### Configuration Model Projects:
 | [Xtext](https://www.eclipse.org/Xtext/download.html)/[Xtend](https://www.eclipse.org/xtend/download.html) Project | Purpose
 | ----------------------------- | ------------- 
 | `mde.iot.config.dsl`          | The grammar definition and all language-specific components (parser, lexer, linker, validation, etc.)
@@ -33,7 +33,7 @@ Configuration Model Projects:
 | `mde.iot.config.dsl.ui`       | The Eclipse editor and other workbench related functionality
 | `mde.iot.config.dsl.ui.tests` | UI tests for the Eclipse editor
 
-Statechart Model Projects:
+### Statechart Model Projects:
 | [Xtext](https://www.eclipse.org/Xtext/download.html)/[Xtend](https://www.eclipse.org/xtend/download.html) Project | Purpose
 | ------------------------------- | ------------- 
 | `mde.iot.stcm4iot.dsl`          | The grammar definition and all language-specific components (parser, lexer, linker, validation, etc.)
