@@ -8,5 +8,5 @@ Welcome to the IoTMoF Manual!
   * [Modelling Languages and Transformations](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Modelling-Languages)
   * [Contributing to the Project](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Contributing-to-the-Project)
 * FAQ
-  * [Version Numbers]()
+  * [Version Numbers](https://github.com/PaulBoutot/IoTMoF-Wiki/wiki/Version-Numbers)
   * [Issues]()
