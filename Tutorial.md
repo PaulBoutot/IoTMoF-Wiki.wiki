@@ -144,11 +144,32 @@ The textual statechart model is generated from the **UCM4IoT Model** and **IoT I
 
 TODO: steps to generate statechart from the IoT Information Model
 
-TODO: steps to combine the two generated statecharts
+To generate the textual statechart model from the **IoT Information Model**, find the mde.iot.acceleo.iotformationmodel2statechart project.
+
+![image](https://github.com/PaulBoutot/IoTMoF-Wiki/assets/23088754/ac77729c-740e-43a7-95d7-7901985c3c1f)
+
+Right-click on the project. Select **Run As > Run Configurations**.
+
+![image](https://github.com/PaulBoutot/IoTMoF-Wiki/assets/23088754/87fc763d-2673-4d0d-be3a-7af3b211ce4d)
+
+![image](https://github.com/PaulBoutot/IoTMoF-Wiki/assets/23088754/d57c4970-7d8b-4479-99b8-3cb41e20eac9)
+
+**Model:** Source IoT Information Model
+**Target:** Target Generation Folder
+
+Click **Run** and you'll generate the textual statechart.
+
+*Note: Combining the two statecharts is easy. Copy and paste the events found from one file's interface, to the other file's interface. Then copy and paste the states/regions from the source file to the target file.*
 
 ## <a name="part2-7"></a>2.7 Creating the Configuration Model
 
-TODO: steps to generate the configuration model from the IoT Information Model
+To generate the configuration model from the IoT Information Model, find the **mde.iot.acceleo.informationmodel2configmodel** acceleo project.
+
+![image](https://github.com/PaulBoutot/IoTMoF-Wiki/assets/23088754/df8f2027-1939-42d2-8937-4a275c613969)
+
+Right-click on the project. Select **Run As > Run Configurations**.
+**Model:** Source IoT Information Model
+**Target:** Target Generation Folder
 
 ## <a name="part2-8"></a>2.8 Generating Code
 
