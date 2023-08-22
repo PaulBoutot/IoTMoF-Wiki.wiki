@@ -142,8 +142,6 @@ The textual statechart model is generated from the **UCM4IoT Model** and **IoT I
 
 ![image](https://user-images.githubusercontent.com/23088754/215114309-b93fc85c-2446-4f29-8c88-d2779f9f6e3f.png)
 
-TODO: steps to generate statechart from the IoT Information Model
-
 To generate the textual statechart model from the **IoT Information Model**, find the mde.iot.acceleo.iotformationmodel2statechart project.
 
 ![image](https://github.com/PaulBoutot/IoTMoF-Wiki/assets/23088754/ac77729c-740e-43a7-95d7-7901985c3c1f)
